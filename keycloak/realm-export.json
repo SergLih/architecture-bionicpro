@@ -119,8 +119,6 @@
         "standardFlowEnabled": true,
         "implicitFlowEnabled": false,
         "directAccessGrantsEnabled": false,
-        "serviceAccountsEnabled": false,
-        "authorizationServicesEnabled": false,
         "attributes": {
           "pkce.code.challenge.method": "S256"
         }
