@@ -112,7 +112,7 @@ services:
       POSTGRES_USER: crm_user
       POSTGRES_PASSWORD: crm_password
     volumes:
-        - ./crm-db:/docker-entrypoint-initdb.d
+        - ./db:/docker-entrypoint-initdb.d
         - crm_db_data:/var/lib/postgresql/data
     ports:
       - "5444:5432"
@@ -146,7 +146,7 @@ services:
       start_period: 30s
     stop_grace_period: 60s
     restart: unless-stopped
-    
+
   airflow-db:
     image: postgres:14
     container_name: bionicpro-airflow-db
